@@ -1,0 +1,121 @@
+[
+    {
+        "id": 1,
+        "title": "Mercado do Bolhão",
+        "schedule": "Seg - Sex 11:00 - 19:00",
+        "address": "R. Formosa 322, 4000-248 Porto",
+        "latitude": 41.1496, 
+        "longitude": -8.6109,
+        "category": "Alimentação",
+        "iconKey": "alimentacao",
+        "county": "Porto",
+        "description": "Uma das feiras mais tradicionais do Porto, conhecida pelos seus produtos frescos do mar e legumes da região. Ambiente familiar e acolhedor, perfeito para passeios de fim de semana e compras sustentáveis diretas do produtor.",
+        "people": [
+          {
+            "id": 1,
+            "name": "Joaquim"
+          },
+          {
+            "id": 2,
+            "name": "Josefina"
+          }
+        ]
+    },
+    {
+      "id": 2,
+      "title": "WOW É Natal",
+      "schedule": "30 Nov 2025",
+      "address": "WOW - World of Wine, Gaia",
+      "latitude": 41.1375, 
+      "longitude": -8.6128,
+      "category": "Velharias",
+      "iconKey": "velharias",
+      "description":"Um mercado sazonal que celebra o espírito natalício com uma variedade de produtos artesanais, decorações festivas e iguarias típicas da época. Localizado no coração do WOW - World of Wine, este mercado é ideal para encontrar presentes únicos e desfrutar de atividades temáticas para toda a família.",
+      "county": "Porto",
+      "people": [
+          {
+            "id": 2,
+            "name": "Josefina"
+          }
+        ]
+    },
+    {
+      "id": 3,
+      "title": "Time Out Market Porto",
+      "schedule": "Todos os dias 10:00 - 00:00",
+      "address": "Praça De Almeida Garrett, Porto 40",
+      "latitude": 41.1579, 
+      "longitude": -8.6291,
+      "category": "Alimentação",
+      "iconKey": "alimentacao",
+      "county": "Porto",
+      "description":"Um mercado gastronómico que reúne o melhor da culinária local e internacional sob o mesmo teto. Com uma seleção curada de restaurantes, bares e quiosques, o Time Out Market é o destino perfeito para os amantes da boa comida que procuram uma experiência culinária diversificada e vibrante.",
+      "people": [
+        {
+          "id": 2,
+          "name": "Josefina"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "title": "Feira da Vandoma",
+      "schedule": "Sáb 08:00 - 13:00",
+      "address": "Avenida 25 de Abril, 4200 Porto",
+      "latitude": 41.1691,
+      "longitude": -8.5997,
+      "category": "Vestuário",
+      "iconKey": "artesanato",
+      "county": "Porto",
+      "description":"Um mercado gastronómico que reúne o melhor da culinária local e internacional sob o mesmo teto. Com uma seleção curada de restaurantes, bares e quiosques, o Time Out Market é o destino perfeito para os amantes da boa comida que procuram uma experiência culinária diversificada e vibrante.",
+      "people": [
+          {
+            "id": 1,
+            "name": "Joaquim"
+          }
+        ]
+    },
+    {
+      "id": 5,
+      "title": "Mercado Municipal de Matosinhos",
+      "schedule": "Ter - Sáb 06:00 - 18:00",
+      "address": "R. França Júnior, 4450-142",
+      "latitude": 41.1780,
+      "longitude": -8.6881,
+      "category": "Cultura",
+      "iconKey": "cultura",
+      "county": "Matosinhos",
+      "description":"Um mercado gastronómico que reúne o melhor da culinária local e internacional sob o mesmo teto. Com uma seleção curada de restaurantes, bares e quiosques, o Time Out Market é o destino perfeito para os amantes da boa comida que procuram uma experiência culinária diversificada e vibrante.",
+      "people": [
+          {
+            "id": 1,
+            "name": "Joaquim"
+          },
+          {
+            "id": 2,
+            "name": "Josefina"
+          }
+        ]
+    },
+    {
+      "id": 6,
+      "title": "Mercado Municipal de Gaia",
+      "schedule": "Seg - Sab 08:00 - 13:00",
+      "address": "Rua do Mercado, Vila Nova de Gaia",
+      "latitude": 41.1343,
+      "longitude": -8.6251,
+      "category": "Velharias",
+      "county": "Vila Nova de Gaia",
+      "description":"Um mercado gastronómico que reúne o melhor da culinária local e internacional sob o mesmo teto. Com uma seleção curada de restaurantes, bares e quiosques, o Time Out Market é o destino perfeito para os amantes da boa comida que procuram uma experiência culinária diversificada e vibrante.",
+      "people": [
+          {
+            "id": 1,
+            "name": "Joaquim"
+          },
+          {
+            "id": 2,
+            "name": "Josefina"
+          }
+        ]
+    }
+]

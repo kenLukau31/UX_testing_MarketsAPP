@@ -1,0 +1,44 @@
+[
+  {
+    "id": "69459dd03747362de525dfdd",
+    "name": "Feira da Vandoma",
+    "description": "A feira de velharias mais famosa da cidade.",
+    "imageUrl": "https://visitas.cm-porto.pt/assets/images/feiras/vandoma.jpg",
+    "address": "Avenida 25 de Abril, Porto",
+    "latitude": 41.1579,
+    "longitude": -8.5779,
+    "openingHours": "Sáb: 16:15 - 13:00",
+    "categories": ["Artesanato", "Velharias", "Decoração"],
+    "iconKey": "artesanato",
+    "sellers": [],
+    "ratings": []
+  },
+  {
+    "id": "6945b925c964c2be6c1ddf53",
+    "name": "Feira de Artesanato de Matosinhos",
+    "description": "Uma feira dedicada a produtos feitos à mão, cerâmicas e têxteis locais…",
+    "imageUrl": "https://www.visitportugal.com/sites/default/files/artesanato_matosinho.jpg",
+    "address": "Parque Basílio Teles, Matosinhos",
+    "latitude": 41.1824,
+    "longitude": -8.6891,
+    "openingHours": "Sáb e Dom: 16:20 - 19:00",
+    "categories": ["Artesanato", "Alimentação", "Têxtil"],
+    "iconKey": "artesanato",
+    "sellers": ["seller1", "seller2"],
+    "ratings": [5, 4]
+  },
+  {
+    "id": "695daea09782be36523ad672",
+    "name": "Mercado do Bolhão Renovado",
+    "description": "O mercado mais icónico do Porto, agora com novos vendedores.",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/bolhao.jpg",
+    "address": "Rua Formosa, Porto",
+    "latitude": 41.1496,
+    "longitude": -8.6065,
+    "openingHours": "Sex: 16:25 - 17:00",
+    "categories": ["Alimentação", "Produtos Locais", "Eventos"],
+    "iconKey": "alimentacao",
+    "sellers": ["seller3"],
+    "ratings": []
+  }
+]
